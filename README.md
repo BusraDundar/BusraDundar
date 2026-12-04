@@ -1,24 +1,25 @@
 <h1 align="center">Hi 👋, I'm Büşra</h1>
-<h3 align="center">Data Engineering Student & SQL Enthusiast</h3>
+<h3 align="center">Computer Programming Student | Data Science, Python & SQL Enthusiast</h3>
 
-- 🔭 I’m currently working on [SQL & Data Engineering Projects](https://github.com/BusraDundar/Database-Management-Notes)
+- 🔭 Currently working on **Exploratory Data Analysis (EDA), Statistical Modeling, and SQL/Database Projects**
+- 🌱 Focusing on **Python, R, Pandas, T-SQL, Microsoft SQL Server, and Machine Learning fundamentals**
+- 📊 Featured Project: **[Mexican Real Estate Market Analysis (Size vs. Location Effects)](https://github.com/BusraDundar/mexico-real-estate-analysis)**
+- 💬 Ask me about **Python Data Analysis, SQL / T-SQL, and Database Management**
+- 📫 Reach me at **bdundar902@gmail.com**
 
-- 🌱 I’m currently learning **Data Engineering, T-SQL, Microsoft SQL Server, Python, Data Science Concepts**
+### Connect with me
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/busradundar)
+[![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:bdundar902@gmail.com)
 
-- 💬 Ask me about **SQL, Database Management, Student Life**
+### Languages & Tools
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![R](https://img.shields.io/badge/R-276DC3?style=for-the-badge&logo=r&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
+![Matplotlib](https://img.shields.io/badge/Matplotlib-11557c?style=for-the-badge)
+![Microsoft SQL Server](https://img.shields.io/badge/Microsoft%20SQL%20Server-CC2927?style=for-the-badge&logo=microsoft-sql-server&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 
-- 📫 How to reach me **bdundar902@gmail.com**
-
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://www.linkedin.com/in/b%C3%BC%C5%9Fra-d-742922323/" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="büşra dündar" height="30" width="40" /></a>
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=BusraDundar&theme=default" alt="GitHub Streak" />
 </p>
-
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://www.microsoft.com/en-us/sql-server" target="_blank" rel="noreferrer"> <img src="https://www.svgrepo.com/show/303229/microsoft-sql-server-logo.svg" alt="mssql" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> </p>
-
-<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=busradundar&show_icons=true&locale=en&layout=compact" alt="busradundar" /></p>
-
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=busradundar&show_icons=true&locale=en" alt="busradundar" /></p>
-
-<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=busradundar" alt="busradundar" /></p>
